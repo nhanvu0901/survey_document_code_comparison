@@ -1,0 +1,59 @@
+# Core comparison and diff libraries
+difflib
+redlines
+deepdiff
+diff-match-patch
+fast-diff-match-patch
+
+# Semantic analysis and NLP
+spacy
+transformers
+sentence-transformers
+nltk
+gensim
+
+# Scientific computing and data processing
+numpy
+pandas
+scipy
+scikit-learn
+
+# Web and API frameworks
+flask
+fastapi
+requests
+beautifulsoup4
+
+# Development and testing utilities
+pytest
+black
+flake8
+mypy
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# File processing
+python-docx
+openpyxl
+PyPDF2
+
+# Database connectivity
+sqlalchemy
+pymongo
+
+# Configuration and environment
+python-dotenv
+pyyaml
+configparser
+
+# Async and concurrency
+asyncio
+aiohttp
+
+# Utilities
+click
+tqdm
+loguru
